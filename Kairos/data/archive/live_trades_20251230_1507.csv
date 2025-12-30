@@ -1,0 +1,2 @@
+trade_id,direction,entry_time,entry_price,exit_time,exit_price,quantity,stop_loss,take_profit,pnl,pnl_pct,exit_reason,regime
+1,SHORT,2025-12-30 12:15:16.339547,87490.43,2025-12-30 12:30:10.772796,87443.17,0.8094357076780732,87564.55571428571,87391.59571428571,38.253931544861494,0.05401733652468591,RSI_NEUTRAL,VOL_CONTRACTION

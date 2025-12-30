@@ -1,0 +1,2 @@
+trade_id,direction,entry_time,entry_price,exit_time,exit_price,quantity,stop_loss,take_profit,pnl,pnl_pct,exit_reason,equity_after,regime
+1,LONG,2025-12-29 07:45:00,89617.71,2025-12-29 09:15:00,89326.0,0.2522849811146632,89399.70257142857,89974.44942857145,-73.59405184096002,-0.32550485835891857,STOP_LOSS,9926.40594815904,CHOP

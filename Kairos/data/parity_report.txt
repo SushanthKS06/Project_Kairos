@@ -1,0 +1,64 @@
+======================================================================
+TRADE PARITY VALIDATION REPORT (TIMESTAMP-BASED MATCHING)
+======================================================================
+Generated: 2025-12-30 17:30:16
+
+SUMMARY
+--------------------------------------------------
+Total Backtest Trades:    54
+Total Live Trades:        10
+Perfect Matches:          5
+Match Rate:               55.6%
+Live Session:             
+
+PRICE TOLERANCE (≤15 bps)
+--------------------------------------------------
+Mean Price Diff (bps):    14.42
+Max Price Diff (bps):     22.15
+Std Price Diff (bps):     5.38
+
+TIMING ANALYSIS (≤1800s tolerance)
+--------------------------------------------------
+Mean Timing Diff (sec):   0.0
+Max Timing Diff (sec):    0.0
+Std Timing Diff (sec):    0.0
+
+MISMATCH BREAKDOWN
+--------------------------------------------------
+Trade Count Mismatches:   44
+Direction Mismatches:     0
+Price Mismatches:         5
+Timestamp Mismatches:     0
+
+PARTIAL MATCHES
+--------------------------------------------------
+Direction Match Only:     5
+Time Match Only:          5
+Price Match Only:         0
+
+UNMATCHED BACKTEST TRADES
+--------------------------------------------------
+  Trade #1: SHORT @ 94351.73 on 2025-12-01 12:11:04.140321
+  Trade #0: LONG @ 93046.21 on 2025-12-01 15:58:10.577126
+  Trade #3: LONG @ 95118.05 on 2025-12-02 13:13:02.008570
+  Trade #2: LONG @ 94726.37 on 2025-12-02 16:47:06.079952
+  Trade #4: SHORT @ 96121.97 on 2025-12-03 09:29:01.707039
+  Trade #5: LONG @ 97136.30 on 2025-12-04 09:37:24.288017
+  Trade #6: LONG @ 96165.96 on 2025-12-04 15:14:11.532245
+  Trade #7: SHORT @ 97163.15 on 2025-12-05 14:09:01.403515
+  Trade #8: SHORT @ 96238.62 on 2025-12-06 13:50:10.237317
+  Trade #9: SHORT @ 95966.20 on 2025-12-07 10:11:41.780284
+  ... and 34 more
+
+======================================================================
+PARITY VERDICT
+======================================================================
+[PARTIAL_PARITY]
+Some backtest trades matched with live trades.
+Review mismatches for potential issues.
+
+LIKELY CAUSES:
+- Different time windows between backtest and live
+- Live session too short to capture all signals
+- Network errors preventing live execution
+======================================================================
